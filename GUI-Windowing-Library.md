@@ -130,7 +130,7 @@ void CreateInterface(void) {
     
     /* attach the label to the main_window directly */
     GuiSetObjectParent(label, main_window);
-    GetSetObjectPosition(label, 30, 50);
+    GuiSetObjectPosition(label, 30, 50);
     
 }
 
