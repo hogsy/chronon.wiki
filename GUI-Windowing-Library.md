@@ -1,5 +1,3 @@
-# GUI/Windowing Library
-
 All functions are prefixed with *Gui*, for example
 *GuiCreateWindow* or *GuiDestroyWindow*.
 
